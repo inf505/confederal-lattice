@@ -221,3 +221,5 @@ The guiding logic:
 **The design is complete.** What remains is stress-testing, scenario modeling, and (if desired) drafting actual charter language.
 
 **Open issues:** see `open-issues.md` (46 stress-test items; 5 CRITICAL).
+
+---
