@@ -222,4 +222,3 @@ The guiding logic:
 
 **Open issues:** see `open-issues.md` (46 stress-test items; 5 CRITICAL).
 
----
